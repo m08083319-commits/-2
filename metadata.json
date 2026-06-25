@@ -1,0 +1,6 @@
+{
+  "name": "Alpha",
+  "description": "A secure offline vault and encryption tool with stealth and duress modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
